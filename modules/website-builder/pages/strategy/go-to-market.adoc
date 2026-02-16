@@ -1,0 +1,31 @@
+= Go-To-Market (GTM) Strategy
+:toc: macro
+
+toc::[]
+
+== 1. Launch Phases
+
+=== Phase 1: Closed Alpha (Days 0-90)
+* *Goal:* Get 10 highly engaged design partners to use the product for free in exchange for brutal feedback.
+* *Acquisition Channel:* Warm outreach, LinkedIn DMs, personal network.
+
+=== Phase 2: Open Beta / Soft Launch (Days 90-180)
+* *Goal:* First 100 paying customers.
+* *Acquisition Channel:* Product Hunt launch, niche Reddit communities, X/Twitter build-in-public.
+
+=== Phase 3: Public Availability (Day 180+)
+* *Goal:* Predictable, scalable growth.
+* *Acquisition Channel:* SEO (Content marketing via our public Knowledge Base), Paid Ads (Google/LinkedIn), Cold Email.
+
+== 2. Marketing Channels
+// Where does your audience hang out online?
+* *Channel 1:* [e.g., HackerNews, IndieHackers]
+* *Channel 2:* [e.g., Industry-specific conferences]
+
+== 3. Key Performance Indicators (KPIs)
+// What metrics matter in year 1?
+IMPORTANT: Focus on leading indicators (Signups, Activation rate) before lagging indicators (MRR, Churn).
+
+* *Target CAC (Customer Acquisition Cost):* [$X]
+* *Target LTV (Life Time Value):* [$Y]
+* *Activation Metric:* [e.g., User completes their first project within 3 days of signup]

@@ -1,0 +1,4 @@
+* xref:index.adoc[Website Builder]
+** xref:strategy/business-porposal.adoc[Business Proposal]
+** xref:strategy/market-analysis.adoc[Market Analysis]
+** xref:strategy/go-to-market.adoc[Go-To-Market Strategy]

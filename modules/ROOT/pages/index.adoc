@@ -1,0 +1,47 @@
+= Smart Web (P.) Ltd. Overview Version 2.0
+:description: Central documentation hub for all SaaS platforms.
+:page-layout: home
+
+// The "Lead" text - slightly larger in some Antora themes
+Welcome to the central documentation hub. This site serves as the "source of truth" for our internal strategies, operations, and individual SaaS platforms.
+
+== Our SaaS Portfolio
+
+Select a project below to dive into its specific technical requirements, deployment guides, and feature sets.
+
+[cols="1,1", frame=none, grid=none]
+|===
+| [.card]
+--
+### xref:website-builder:index.adoc[Website Builder]
+The primary platform for user engagement. Includes CRM integration and billing logic.
+--
+| [.card]
+--
+### xref:second-sass:index.adoc[Second SaaS]
+Our data analytics engine. Focuses on strategy, market analysis, and high-level ops.
+--
+|===
+
+---
+
+== Core Operations & Strategy
+
+Documentation that applies across all projects:
+
+* **xref:project-ops/workflow.adoc[Standard Workflow]**: How we move from idea to production.
+* **xref:strategy/market-analysis.adoc[Market Analysis]**: Our current competitive landscape.
+
+[TIP]
+====
+If you can't find what you're looking for, check the **Search Bar** at the top or reach out to the DevOps team in the `#docs-support` Slack channel.
+====
+
+== Contributing
+
+This documentation is built using **Antora**. To propose changes:
+
+1. Clone the repository.
+2. Create a new branch.
+3. Edit the `.adoc` files in the relevant module.
+4. Submit a Merge Request.

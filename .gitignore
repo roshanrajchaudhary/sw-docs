@@ -1,0 +1,15 @@
+/node_modules/
+/dist/
+/build/
+/output/
+/.env
+.DS_Store
+*.log
+*.cache
+*.tmp
+*.bak
+*.swp
+*.swo
+*.zip   
+
+package-lock.json

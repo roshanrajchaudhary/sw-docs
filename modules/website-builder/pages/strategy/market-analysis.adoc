@@ -1,0 +1,45 @@
+= Market Research & Competitive Landscape
+:toc: macro
+
+toc::[]
+
+== 1. Market Sizing
+// Use factual numbers and industry reports to estimate your market size.
+* *TAM (Total Addressable Market):* [e.g., $5 Billion global market for X]
+* *SAM (Serviceable Addressable Market):* [e.g., $500 Million market in our target region/sector]
+* *SOM (Serviceable Obtainable Market):* [e.g., $5 Million goal for the next 3 years]
+
+== 2. Target Audience (Buyer Personas)
+// Who actually holds the credit card? Who uses the software? (Sometimes they are different people).
+
+=== Persona A: The Decision Maker
+* *Role:* [e.g., VP of Engineering, Small Business Owner]
+* *Goals:* [e.g., Reduce costs, increase team velocity]
+* *Objections:* [e.g., Budget constraints, fear of switching tools]
+
+=== Persona B: The End User
+* *Role:* [e.g., Junior Developer, Marketing Associate]
+* *Goals:* [e.g., Get work done faster, automate boring tasks]
+
+== 3. Competitor Analysis
+// Identify your top 3-5 competitors. Be brutally honest about their strengths.
+
+[cols="1,2,2,2", options="header"]
+|===
+| Competitor Name 
+| Their Strengths 
+| Their Weaknesses 
+| Our Edge
+
+| Legacy Corp X 
+| Massive brand trust, feature-rich 
+| Slow, expensive, terrible UI 
+| Modern UX, faster onboarding, cheaper
+
+| Startup Y 
+| Great UI, cheap 
+| Lacks advanced integrations 
+| We offer enterprise-grade integrations
+|===
+
+TIP: Don't just look at direct competitors. Consider "Excel/Spreadsheets" or "Doing nothing" as massive competitors.

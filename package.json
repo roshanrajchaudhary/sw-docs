@@ -1,0 +1,18 @@
+{
+	"name": "smartweb-workspace",
+	"version": "0.0.1",
+	"description": "A collection of the documentation for the SmartWeb project.",
+	"author": {
+		"name": "Roshan Raj Chaudhary",
+		"email": "email@roshanrajchaudhary.com.np",
+		"url": "https://roshanrajchaudhary.com.np"
+	},
+	"license": "Proprietary",
+	"scripts": {
+		"antora": "npx antora antora-playbook.yml",
+		"build": "antora antora-playbook.yml"
+	},
+	"devDependencies": {
+		"antora": "3.1.14"
+	}
+}

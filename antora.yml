@@ -1,0 +1,8 @@
+name: smart-web
+version: '0.1'
+display_version: 'v0.1 (alpha)'
+prerelease: false
+title: Smart Web (P.) Ltd.
+nav:
+  - modules/ROOT/nav.adoc
+  - modules/website-builder/nav.adoc
